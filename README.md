@@ -1,7 +1,7 @@
 <h1 align="center">Hey there, I'm Rafa Fiuza 🤩</h1>
 
 <p align="center">
-  Computer Science @ <strong>Universidade Federal Fluminense (UFF)</strong><br>
+  Computer Science | <strong>Universidade Federal Fluminense (UFF)</strong><br>
   📍 Rio de Janeiro, Brazil
 </p>
 
